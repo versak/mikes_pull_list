@@ -109,7 +109,7 @@
     gap: 0.4rem;
     margin-bottom: 2rem;
     border-bottom: 1px solid var(--sk-border);
-    overflow-x: auto;
+    overflow-x: hidden;
   }
   .tab {
     display: inline-flex;
