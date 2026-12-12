@@ -11,7 +11,7 @@ Pulls and subscription releases are kept for 30 days after their release date, t
 
 ## Setup
 
-Requires Node 20.6+.
+Requires Node 26+.
 
 ```sh
 npm install
